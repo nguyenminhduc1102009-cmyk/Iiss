@@ -22,6 +22,9 @@ jobs:
         with:
           gradle-version: "8.9"
 
+      - name: Giải nén mã nguồn
+        run: unzip -oq *.zip
+
       # Tự tìm thư mục project, dù nằm ở gốc repo hay trong thư mục AITraLoi
       - name: Build
         env:
